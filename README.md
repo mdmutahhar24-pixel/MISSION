@@ -1,0 +1,2 @@
+# MISSION
+A terminal game
